@@ -11,17 +11,13 @@ Ilustrasi SNR menunjukkan bagaimana suatu sinyal mengalami gangguan selama prose
 Rumus Perhitungan SNR :
 
 - Dalam bentuk perbandingan daya 
-
-SNR = Psignal/Pnoise
+<img width="133" height="53" alt="image" src="https://github.com/user-attachments/assets/278c68f3-89e5-4bfd-955b-b40f14a72e5c" />
 
 - Dalam bentuk decibel (dB)
-
-SNRdB = 10log10 (Psignal/Pnoise)
+<img width="221" height="52" alt="image" src="https://github.com/user-attachments/assets/69787bab-16cc-4fac-a551-fcf022f13899" />
 
 - Jika Berdasarkan Tegangan 
-
-SNRdB = 20log10 (Vsignal/Vnoise)
-
+<img width="223" height="59" alt="image" src="https://github.com/user-attachments/assets/48f22b84-2f13-483e-bb9e-ecfda64347ba" />
 Interpretasi Nilai SNR : 
 - Jika SNR tinggi   : Sinyal Jelas, noise kecil, kualitas baik
 - Jika SNR rendah : Sinyal Terganggu, noise besar, kualitas buruk
@@ -38,7 +34,7 @@ Contoh soal dan pembahasan
 1. Daya sinyal sebesar 200mW dan daya noise sebesar 5 mW. Hitung SNR dalam rasio dan dB.
 Penyelesaian : 
 Rasio : 
-SNR = 200/5=40
+<img width="135" height="51" alt="image" src="https://github.com/user-attachments/assets/3ceba896-46dd-4fff-90da-cd82ffa06efa" />
 
 Dalam dB : 
 SNRdB = 10log10(40) = 10 x 1.602 = 16.02 dB

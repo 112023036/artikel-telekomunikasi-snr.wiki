@@ -18,6 +18,7 @@ Rumus Perhitungan SNR :
 
 - Jika Berdasarkan Tegangan 
 <img width="223" height="59" alt="image" src="https://github.com/user-attachments/assets/48f22b84-2f13-483e-bb9e-ecfda64347ba" />
+
 Interpretasi Nilai SNR : 
 - Jika SNR tinggi   : Sinyal Jelas, noise kecil, kualitas baik
 - Jika SNR rendah : Sinyal Terganggu, noise besar, kualitas buruk
@@ -34,10 +35,10 @@ Contoh soal dan pembahasan
 1. Daya sinyal sebesar 200mW dan daya noise sebesar 5 mW. Hitung SNR dalam rasio dan dB.
 Penyelesaian : 
 Rasio : 
-<img width="135" height="51" alt="image" src="https://github.com/user-attachments/assets/3ceba896-46dd-4fff-90da-cd82ffa06efa" />
+<img width="139" height="45" alt="image" src="https://github.com/user-attachments/assets/48a20275-6700-4e92-ac1b-06ee4a60e6d2" />
 
 Dalam dB : 
-SNRdB = 10log10(40) = 10 x 1.602 = 16.02 dB
+<img width="307" height="29" alt="image" src="https://github.com/user-attachments/assets/49176971-f71a-4455-8627-d5cdfd52b9bd" />
 
 Kesimpulan 
 

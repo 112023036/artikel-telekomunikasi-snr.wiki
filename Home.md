@@ -33,6 +33,7 @@ Perkiraan Kualitas :
 
 Contoh soal dan pembahasan 
 1. Daya sinyal sebesar 200mW dan daya noise sebesar 5 mW. Hitung SNR dalam rasio dan dB.
+
 Penyelesaian : 
 Rasio : 
 

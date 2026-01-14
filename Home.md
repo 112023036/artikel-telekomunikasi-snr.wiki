@@ -35,6 +35,7 @@ Contoh soal dan pembahasan
 1. Daya sinyal sebesar 200mW dan daya noise sebesar 5 mW. Hitung SNR dalam rasio dan dB.
 
 Penyelesaian : 
+
 Rasio : 
 
 <img width="139" height="45" alt="image" src="https://github.com/user-attachments/assets/48a20275-6700-4e92-ac1b-06ee4a60e6d2" />

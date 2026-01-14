@@ -2,7 +2,7 @@ Signal To Noise Rasio (SNR)
 
 Signal to Noise Rasio adalah rasio perbandingan antara kekuatan sinyal informasi yang diinginkan dengan kekuatan derau (noise) atau gangguan yang menyertainya, diukur dalam desibel (dB); SNR yang tinggi menunjukkan kualitas sinyal yang baik dan jernih, sementara SNR rendah berarti sinyal tercampur banyak derau, membuatnya sulit diterima atau dipahami, sangat penting dalam telekomunikasi, audio, dan pencitraan untuk menentukan kualitas. 
 
-Penjelasan dengan Ilustrasi SNR
+- Penjelasan dengan Ilustrasi SNR
 <img width="975" height="650" alt="image" src="https://github.com/user-attachments/assets/b6605c03-4a66-427c-980f-46bcac26b6e9" />
 
  
@@ -41,6 +41,7 @@ Rasio :
 <img width="139" height="45" alt="image" src="https://github.com/user-attachments/assets/48a20275-6700-4e92-ac1b-06ee4a60e6d2" />
 
 Dalam dB : 
+
 <img width="307" height="29" alt="image" src="https://github.com/user-attachments/assets/49176971-f71a-4455-8627-d5cdfd52b9bd" />
 
 Kesimpulan 

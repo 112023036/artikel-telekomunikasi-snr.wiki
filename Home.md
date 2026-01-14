@@ -44,6 +44,7 @@ Dalam dB :
 
 <img width="307" height="29" alt="image" src="https://github.com/user-attachments/assets/49176971-f71a-4455-8627-d5cdfd52b9bd" />
 
+
 Kesimpulan 
 
 Signal to Noise Ratio (SNR) menjelaskan perbandingan antara sinyal yang diinginkan dan noise yang tidak diinginkan pada sistem telekomunikasi. Ilustrasi SNR menunjukkan bahwa sinyal yang dikirim selalu berpotensi tercemar noise selama proses transmisi, sehingga kualitas sinyal di penerima bergantung pada seberapa besar SNR-nya. Nilai SNR yang tinggi menunjukkan kualitas komunikasi yang baik, sedangkan nilai SNR yang rendah menunjukkan komunikasi yang penuh gangguan
